@@ -28,7 +28,7 @@ selected_item = st.radio(
     ["健康の専門家", "掃除の専門家"]
 )
 
-input_message = st.text_input(label = "専門家に聞きたいことを記載してください。。")
+input_message = st.text_input(label = "専門家に聞きたいことを記載してください。")
 
 if selected_item == "健康の専門家":
     sysmsg = "あなたは健康に関するアドバイザーです。安全なアドバイスを提供してださい。"
